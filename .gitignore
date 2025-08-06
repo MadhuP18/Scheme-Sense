@@ -1,0 +1,10 @@
+# Virtual Environment
+venv/
+.venv/
+
+# API Keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
